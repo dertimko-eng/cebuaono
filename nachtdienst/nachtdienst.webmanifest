@@ -1,0 +1,33 @@
+{
+  "name": "Nachtdienst · Die Nachtapotheke",
+  "short_name": "Nachtdienst",
+  "lang": "de",
+  "dir": "ltr",
+  "description": "Medikamente und Gesundheit. Entscheidungen aus dem Alltag in 17 Fällen.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06151d",
+  "theme_color": "#06151d",
+  "icons": [
+    {
+      "src": "medien/symbol-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "medien/symbol-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "medien/symbol-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
